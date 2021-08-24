@@ -5,7 +5,7 @@ The NCBI Sequence Read Archive (SRA) is the largest publicly available repositor
 Before starting the submission, you can prepare your personal information, general information about the project and fundings, and the metadata and sample attribute tables. SRA autosaves all the information you provide so you may leave your submission at any step and come back later to complete it.
 The submission steps are as follows:
 Page 1 - Submitter
-https://drive.google.com/drive/folders/15mYCCegr2eOU7mMtNK0-TO5pccpJ1eDi
+
 Page 2 -  General info
 
 Page 3 - Project info 
